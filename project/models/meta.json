@@ -1,0 +1,1 @@
+{"features": ["attendance", "study_hours", "previous_marks", "assignment_score", "sleep_hours", "participation", "parental_support"], "classes": ["At-Risk", "Average", "High"]}

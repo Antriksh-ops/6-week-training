@@ -1,0 +1,206 @@
+{
+ "n_rows": 1200,
+ "n_train": 960,
+ "n_test": 240,
+ "class_counts": {
+  "Average": 688,
+  "High": 312,
+  "At-Risk": 200
+ },
+ "train_class_counts": {
+  "At-Risk": 160,
+  "Average": 550,
+  "High": 250
+ },
+ "test_class_counts": {
+  "At-Risk": 40,
+  "Average": 138,
+  "High": 62
+ },
+ "classification": {
+  "Logistic Regression": {
+   "cv_mean": 0.8114583333333332,
+   "cv_std": 0.02990145853001525,
+   "accuracy": 0.8125,
+   "precision": 0.8117728217728217,
+   "recall": 0.8125,
+   "f1": 0.8117379635319079,
+   "macro_f1": 0.7933298834646481
+  },
+  "K-Nearest Neighbours": {
+   "cv_mean": 0.7645833333333333,
+   "cv_std": 0.03097097655691355,
+   "accuracy": 0.75,
+   "precision": 0.7551576028138528,
+   "recall": 0.75,
+   "f1": 0.7422478472412188,
+   "macro_f1": 0.7017748131314194
+  },
+  "Naive Bayes": {
+   "cv_mean": 0.8041666666666666,
+   "cv_std": 0.03735504391050231,
+   "accuracy": 0.7875,
+   "precision": 0.788478997289973,
+   "recall": 0.7875,
+   "f1": 0.7878646045312713,
+   "macro_f1": 0.7719441052774386
+  },
+  "Decision Tree": {
+   "cv_mean": 0.7458333333333333,
+   "cv_std": 0.03149211762048117,
+   "accuracy": 0.7375,
+   "precision": 0.7373296776337653,
+   "recall": 0.7375,
+   "f1": 0.7327954833633206,
+   "macro_f1": 0.6984556964985874
+  },
+  "SVM (RBF)": {
+   "cv_mean": 0.7979166666666667,
+   "cv_std": 0.03200477394945253,
+   "accuracy": 0.7583333333333333,
+   "precision": 0.7567274305555555,
+   "recall": 0.7583333333333333,
+   "f1": 0.7559439378588314,
+   "macro_f1": 0.7264156253517955
+  },
+  "Random Forest": {
+   "cv_mean": 0.7927083333333333,
+   "cv_std": 0.028980057798424077,
+   "accuracy": 0.7958333333333333,
+   "precision": 0.7943976794448867,
+   "recall": 0.7958333333333333,
+   "f1": 0.7928990570897444,
+   "macro_f1": 0.7631077963672199
+  },
+  "Gradient Boosting": {
+   "cv_mean": 0.7958333333333333,
+   "cv_std": 0.043625815815358196,
+   "accuracy": 0.775,
+   "precision": 0.7742543859649123,
+   "recall": 0.775,
+   "f1": 0.7745273012359344,
+   "macro_f1": 0.752042534706726
+  }
+ },
+ "tuned": {
+  "Random Forest": {
+   "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+   },
+   "cv_best": 0.7927083333333333,
+   "accuracy": 0.7958333333333333,
+   "precision": 0.7943976794448867,
+   "recall": 0.7958333333333333,
+   "f1": 0.7928990570897444
+  },
+  "Gradient Boosting": {
+   "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "n_estimators": 100
+   },
+   "cv_best": 0.7958333333333333,
+   "accuracy": 0.775,
+   "precision": 0.7742543859649123,
+   "recall": 0.775,
+   "f1": 0.7745273012359344
+  },
+  "Logistic Regression": {
+   "best_params": {
+    "C": 10
+   },
+   "cv_best": 0.8145833333333332,
+   "accuracy": 0.8166666666666667,
+   "precision": 0.815961193241267,
+   "recall": 0.8166666666666667,
+   "f1": 0.8160105409495654
+  }
+ },
+ "final_name": "Logistic Regression",
+ "confusion": [
+  [
+   29,
+   11,
+   0
+  ],
+  [
+   8,
+   118,
+   12
+  ],
+  [
+   0,
+   13,
+   49
+  ]
+ ],
+ "report": {
+  "At-Risk": {
+   "precision": 0.7837837837837838,
+   "recall": 0.725,
+   "f1-score": 0.7532467532467533,
+   "support": 40.0
+  },
+  "Average": {
+   "precision": 0.8309859154929577,
+   "recall": 0.855072463768116,
+   "f1-score": 0.8428571428571429,
+   "support": 138.0
+  },
+  "High": {
+   "precision": 0.8032786885245902,
+   "recall": 0.7903225806451613,
+   "f1-score": 0.7967479674796748,
+   "support": 62.0
+  },
+  "accuracy": 0.8166666666666667,
+  "macro avg": {
+   "precision": 0.8060161292671105,
+   "recall": 0.7901316814710923,
+   "f1-score": 0.7976172878611903,
+   "support": 240.0
+  },
+  "weighted avg": {
+   "precision": 0.815961193241267,
+   "recall": 0.8166666666666667,
+   "f1-score": 0.8160105409495654,
+   "support": 240.0
+  }
+ },
+ "roc_auc": {
+  "At-Risk": 0.968375,
+  "Average": 0.8837737993748223,
+  "High": 0.945632475534614
+ },
+ "regression": {
+  "Linear Regression": {
+   "mae": 3.8331403513590154,
+   "rmse": 4.708737416834606,
+   "r2": 0.848194320762976
+  },
+  "Random Forest Regressor": {
+   "mae": 4.203154166666674,
+   "rmse": 5.237730389744034,
+   "r2": 0.8121698293442574
+  },
+  "Gradient Boosting Regressor": {
+   "mae": 4.23643782343591,
+   "rmse": 5.15747376143624,
+   "r2": 0.8178818925892057
+  }
+ },
+ "reg_best": "Linear Regression",
+ "importance": {
+  "previous_marks": 0.2296,
+  "assignment_score": 0.0937,
+  "study_hours": 0.0396,
+  "attendance": 0.0187,
+  "sleep_hours": 0.0162,
+  "participation": 0.0075,
+  "parental_support": 0.0054
+ },
+ "best_untuned": "Logistic Regression",
+ "final_acc": 0.8166666666666667
+}
